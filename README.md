@@ -1,2 +1,2 @@
 # hello-world-api
-MGMT 545
+This is my first API
